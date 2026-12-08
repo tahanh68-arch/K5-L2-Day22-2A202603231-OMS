@@ -1,0 +1,35 @@
+{
+  "dataset": "class-a",
+  "images_oms": 20,
+  "boxes": 41,
+  "person": 20,
+  "child": 8,
+  "child_seat": 16,
+  "item": 5,
+  "images_pose": 8,
+  "skeletons": 8,
+  "points": 136,
+  "schema_errors": 0,
+  "review_flags": 12,
+  "review_log_rows": 39,
+  "open_review_rows": 0,
+  "disagreements": {
+    "oms_box": 1,
+    "pose_points": 24,
+    "resolution": "primary_selected_by_group"
+  },
+  "scope_exclusions": [
+    "d22_wa05.jpg",
+    "d22_wa09.jpg"
+  ],
+  "human_confirmations": {
+    "independent_annotation": true,
+    "primary_adjudication": true,
+    "scope_exclusions": true,
+    "pending_flags_cross_review": true
+  },
+  "annotation_handoff_proposal": "Release on reviewed scope, subject to Coach evaluation",
+  "submission_decision": "Hold",
+  "submission_blocker": "TEAM has 3 members; official verify-submission requires 4 or 5. No checker changes or fabricated members.",
+  "gold_accuracy": null
+}
