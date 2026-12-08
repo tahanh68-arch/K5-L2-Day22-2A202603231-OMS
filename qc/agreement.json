@@ -1,0 +1,602 @@
+{
+  "oms": {
+    "type": "inter_annotation_comparison_not_gold_accuracy",
+    "images": 5,
+    "box_pairs": 14,
+    "unmatched_boxes": 0,
+    "mean_box_iou": 0.9966453935526101,
+    "attributes": {
+      "label": {
+        "hits": 14,
+        "support": 14,
+        "agreement": 1.0
+      },
+      "seat": {
+        "hits": 14,
+        "support": 14,
+        "agreement": 1.0
+      },
+      "age": {
+        "hits": 8,
+        "support": 8,
+        "agreement": 1.0
+      },
+      "belt": {
+        "hits": 8,
+        "support": 8,
+        "agreement": 1.0
+      },
+      "can_review": {
+        "hits": 8,
+        "support": 8,
+        "agreement": 1.0
+      },
+      "occluded": {
+        "hits": 14,
+        "support": 14,
+        "agreement": 1.0
+      }
+    },
+    "pose_pairs": 0,
+    "point_state_hits": 0,
+    "point_state_support": 0,
+    "coordinate_within_tolerance": 0,
+    "coordinate_support": 0,
+    "details": [
+      {
+        "image": "d22_wa11.jpg",
+        "kind": "box",
+        "a": "865da63d190cf090-b2",
+        "b": "865da63d190cf090-b2",
+        "iou": 0.9530355097365406,
+        "max_coordinate_delta_px": 20.5,
+        "attributes": {},
+        "bbox_a": [
+          551.0,
+          223.0,
+          959.0,
+          639.0
+        ],
+        "bbox_b": [
+          551.0,
+          202.5,
+          959.0,
+          639.0
+        ]
+      }
+    ]
+  },
+  "pose": {
+    "type": "inter_annotation_comparison_not_gold_accuracy",
+    "images": 3,
+    "box_pairs": 0,
+    "unmatched_boxes": 0,
+    "mean_box_iou": null,
+    "attributes": {
+      "label": {
+        "hits": 0,
+        "support": 0,
+        "agreement": null
+      },
+      "seat": {
+        "hits": 0,
+        "support": 0,
+        "agreement": null
+      },
+      "age": {
+        "hits": 0,
+        "support": 0,
+        "agreement": null
+      },
+      "belt": {
+        "hits": 0,
+        "support": 0,
+        "agreement": null
+      },
+      "can_review": {
+        "hits": 0,
+        "support": 0,
+        "agreement": null
+      },
+      "occluded": {
+        "hits": 0,
+        "support": 0,
+        "agreement": null
+      }
+    },
+    "pose_pairs": 4,
+    "point_state_hits": 68,
+    "point_state_support": 68,
+    "coordinate_within_tolerance": 40,
+    "coordinate_support": 64,
+    "details": [
+      {
+        "image": "d22_wa08.jpg",
+        "kind": "point",
+        "seat": "S3",
+        "point_id": 6,
+        "a": {
+          "id": 6,
+          "state": "visible",
+          "x": 332.87,
+          "y": 327.56
+        },
+        "b": {
+          "id": 6,
+          "state": "visible",
+          "x": 334.0,
+          "y": 338.53
+        },
+        "max_coordinate_delta_px": 10.96999999999997,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa08.jpg",
+        "kind": "point",
+        "seat": "S3",
+        "point_id": 10,
+        "a": {
+          "id": 10,
+          "state": "visible",
+          "x": 299.08,
+          "y": 403.57
+        },
+        "b": {
+          "id": 10,
+          "state": "visible",
+          "x": 291.0,
+          "y": 411.0
+        },
+        "max_coordinate_delta_px": 8.079999999999984,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa08.jpg",
+        "kind": "point",
+        "seat": "S3",
+        "point_id": 11,
+        "a": {
+          "id": 11,
+          "state": "visible",
+          "x": 239.27,
+          "y": 350.06
+        },
+        "b": {
+          "id": 11,
+          "state": "visible",
+          "x": 242.0,
+          "y": 344.0
+        },
+        "max_coordinate_delta_px": 6.060000000000002,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa08.jpg",
+        "kind": "point",
+        "seat": "S3",
+        "point_id": 14,
+        "a": {
+          "id": 14,
+          "state": "visible",
+          "x": 311.84,
+          "y": 459.45
+        },
+        "b": {
+          "id": 14,
+          "state": "visible",
+          "x": 297.37,
+          "y": 435.97
+        },
+        "max_coordinate_delta_px": 23.47999999999996,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa08.jpg",
+        "kind": "point",
+        "seat": "S3",
+        "point_id": 15,
+        "a": {
+          "id": 15,
+          "state": "visible",
+          "x": 215.02,
+          "y": 444.23
+        },
+        "b": {
+          "id": 15,
+          "state": "visible",
+          "x": 214.63,
+          "y": 434.74
+        },
+        "max_coordinate_delta_px": 9.490000000000009,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa08.jpg",
+        "kind": "point",
+        "seat": "S3",
+        "point_id": 16,
+        "a": {
+          "id": 16,
+          "state": "visible",
+          "x": 294.57,
+          "y": 522.2
+        },
+        "b": {
+          "id": 16,
+          "state": "visible",
+          "x": 289.0,
+          "y": 515.0
+        },
+        "max_coordinate_delta_px": 7.2000000000000455,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa08.jpg",
+        "kind": "point",
+        "seat": "S3",
+        "point_id": 17,
+        "a": {
+          "id": 17,
+          "state": "visible",
+          "x": 155.0,
+          "y": 523.42
+        },
+        "b": {
+          "id": 17,
+          "state": "visible",
+          "x": 134.0,
+          "y": 520.0
+        },
+        "max_coordinate_delta_px": 21.0,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa08.jpg",
+        "kind": "point",
+        "seat": "S5",
+        "point_id": 6,
+        "a": {
+          "id": 6,
+          "state": "visible",
+          "x": 798.52,
+          "y": 309.26
+        },
+        "b": {
+          "id": 6,
+          "state": "visible",
+          "x": 787.0,
+          "y": 295.0
+        },
+        "max_coordinate_delta_px": 14.259999999999991,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa08.jpg",
+        "kind": "point",
+        "seat": "S5",
+        "point_id": 7,
+        "a": {
+          "id": 7,
+          "state": "visible",
+          "x": 585.7,
+          "y": 303.03
+        },
+        "b": {
+          "id": 7,
+          "state": "visible",
+          "x": 579.0,
+          "y": 296.0
+        },
+        "max_coordinate_delta_px": 7.029999999999973,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa08.jpg",
+        "kind": "point",
+        "seat": "S5",
+        "point_id": 8,
+        "a": {
+          "id": 8,
+          "state": "visible",
+          "x": 788.34,
+          "y": 399.58
+        },
+        "b": {
+          "id": 8,
+          "state": "visible",
+          "x": 816.0,
+          "y": 397.0
+        },
+        "max_coordinate_delta_px": 27.659999999999968,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa08.jpg",
+        "kind": "point",
+        "seat": "S5",
+        "point_id": 9,
+        "a": {
+          "id": 9,
+          "state": "visible",
+          "x": 549.06,
+          "y": 408.21
+        },
+        "b": {
+          "id": 9,
+          "state": "visible",
+          "x": 550.0,
+          "y": 415.0
+        },
+        "max_coordinate_delta_px": 6.7900000000000205,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa08.jpg",
+        "kind": "point",
+        "seat": "S5",
+        "point_id": 10,
+        "a": {
+          "id": 10,
+          "state": "visible",
+          "x": 855.96,
+          "y": 502.43
+        },
+        "b": {
+          "id": 10,
+          "state": "visible",
+          "x": 863.0,
+          "y": 520.0
+        },
+        "max_coordinate_delta_px": 17.569999999999993,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa08.jpg",
+        "kind": "point",
+        "seat": "S5",
+        "point_id": 11,
+        "a": {
+          "id": 11,
+          "state": "visible",
+          "x": 571.87,
+          "y": 530.96
+        },
+        "b": {
+          "id": 11,
+          "state": "visible",
+          "x": 585.0,
+          "y": 549.0
+        },
+        "max_coordinate_delta_px": 18.039999999999964,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa20.jpg",
+        "kind": "point",
+        "seat": "S5",
+        "point_id": 8,
+        "a": {
+          "id": 8,
+          "state": "visible",
+          "x": 737.0,
+          "y": 388.0
+        },
+        "b": {
+          "id": 8,
+          "state": "visible",
+          "x": 723.88,
+          "y": 375.3
+        },
+        "max_coordinate_delta_px": 13.120000000000005,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa20.jpg",
+        "kind": "point",
+        "seat": "S5",
+        "point_id": 9,
+        "a": {
+          "id": 9,
+          "state": "visible",
+          "x": 632.0,
+          "y": 392.0
+        },
+        "b": {
+          "id": 9,
+          "state": "visible",
+          "x": 615.61,
+          "y": 374.6
+        },
+        "max_coordinate_delta_px": 17.399999999999977,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa20.jpg",
+        "kind": "point",
+        "seat": "S5",
+        "point_id": 10,
+        "a": {
+          "id": 10,
+          "state": "visible",
+          "x": 750.0,
+          "y": 411.0
+        },
+        "b": {
+          "id": 10,
+          "state": "visible",
+          "x": 743.46,
+          "y": 399.85
+        },
+        "max_coordinate_delta_px": 11.149999999999977,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa20.jpg",
+        "kind": "point",
+        "seat": "S5",
+        "point_id": 14,
+        "a": {
+          "id": 14,
+          "state": "visible",
+          "x": 748.79,
+          "y": 441.22
+        },
+        "b": {
+          "id": 14,
+          "state": "visible",
+          "x": 747.81,
+          "y": 434.94
+        },
+        "max_coordinate_delta_px": 6.28000000000003,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa20.jpg",
+        "kind": "point",
+        "seat": "S5",
+        "point_id": 15,
+        "a": {
+          "id": 15,
+          "state": "visible",
+          "x": 641.75,
+          "y": 456.2
+        },
+        "b": {
+          "id": 15,
+          "state": "visible",
+          "x": 654.75,
+          "y": 452.28
+        },
+        "max_coordinate_delta_px": 13.0,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa20.jpg",
+        "kind": "point",
+        "seat": "S5",
+        "point_id": 16,
+        "a": {
+          "id": 16,
+          "state": "visible",
+          "x": 794.82,
+          "y": 513.68
+        },
+        "b": {
+          "id": 16,
+          "state": "visible",
+          "x": 804.82,
+          "y": 520.55
+        },
+        "max_coordinate_delta_px": 10.0,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa20.jpg",
+        "kind": "point",
+        "seat": "S5",
+        "point_id": 17,
+        "a": {
+          "id": 17,
+          "state": "visible",
+          "x": 664.75,
+          "y": 516.07
+        },
+        "b": {
+          "id": 17,
+          "state": "visible",
+          "x": 675.53,
+          "y": 520.24
+        },
+        "max_coordinate_delta_px": 10.779999999999973,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa13.jpg",
+        "kind": "point",
+        "seat": "S3",
+        "point_id": 5,
+        "a": {
+          "id": 5,
+          "state": "occluded",
+          "x": 237.0,
+          "y": 433.0
+        },
+        "b": {
+          "id": 5,
+          "state": "occluded",
+          "x": 261.1,
+          "y": 424.63
+        },
+        "max_coordinate_delta_px": 24.100000000000023,
+        "tolerance_px": 20
+      },
+      {
+        "image": "d22_wa13.jpg",
+        "kind": "point",
+        "seat": "S3",
+        "point_id": 15,
+        "a": {
+          "id": 15,
+          "state": "visible",
+          "x": 202.94,
+          "y": 576.13
+        },
+        "b": {
+          "id": 15,
+          "state": "visible",
+          "x": 197.26,
+          "y": 579.37
+        },
+        "max_coordinate_delta_px": 5.680000000000007,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa13.jpg",
+        "kind": "point",
+        "seat": "S3",
+        "point_id": 16,
+        "a": {
+          "id": 16,
+          "state": "visible",
+          "x": 248.36,
+          "y": 619.03
+        },
+        "b": {
+          "id": 16,
+          "state": "visible",
+          "x": 239.58,
+          "y": 614.94
+        },
+        "max_coordinate_delta_px": 8.780000000000001,
+        "tolerance_px": 5
+      },
+      {
+        "image": "d22_wa13.jpg",
+        "kind": "point",
+        "seat": "S3",
+        "point_id": 17,
+        "a": {
+          "id": 17,
+          "state": "visible",
+          "x": 153.16,
+          "y": 626.77
+        },
+        "b": {
+          "id": 17,
+          "state": "visible",
+          "x": 159.95,
+          "y": 617.1
+        },
+        "max_coordinate_delta_px": 9.669999999999959,
+        "tolerance_px": 5
+      }
+    ]
+  },
+  "attestation": "Theo xác nhận của nhóm: mọi người đã tự gán lại độc lập; Quân và Thành phụ trách lượt độc lập theo TEAM.md. Nhãn hỗ trợ trước đó được lưu riêng. Đây là xác nhận của nhóm, không được suy ra từ trường source hoặc số đo đồng thuận.",
+  "adjudication": {
+    "decision": "primary_selected_by_group",
+    "box_disagreements": 1,
+    "pose_coordinate_disagreements": 24,
+    "source": "Nhóm xác nhận sau khi xem phạm vi bất đồng; giữ nguyên bản độc lập."
+  }
+}
